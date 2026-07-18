@@ -1,4 +1,13 @@
 # Geospatial Catastrophe Risk and Exposure Hotspot Analysis
+## Table of Contents
+- [Why this project](#why-this-project)
+- [What's in this repository](#whats-in-this-repository)
+- [The synthetic portfolio](#the-synthetic-portfolio)
+- [Methodology](#methodology)
+- [Key results](#key-results)
+- [Power BI-ready workbook](#power-bi-ready-workbook)
+- [Tools used](#tools-used)
+- [Limitations](#limitations)
 ### Hurricane Peril | Synthetic Commercial Property Portfolio
 
 An end-to-end catastrophe risk analytics project demonstrating the core workflow used in
